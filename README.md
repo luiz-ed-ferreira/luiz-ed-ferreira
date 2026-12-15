@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Luiz Eduardo
 
-[Curriculum PT-BR](PT_BR_LuizEduardo_Ferreira_currículo_2026_v07.pdf) | [Cover Letter PT-BR](Carta%20de%20apresentação%20-%20Luiz%20Eduardo_PT_BR_v07.pdf)
+[Curriculum ENG](Curriculum%20-%20Luiz%20Eduardo%20Ferreira%20-%20Data%20[ENG].pdf) | [Cover Letter ENG](Cover%20letter%20%20-%20Luiz%20Eduardo%20Ferreira%20-%20Data%20[ENG].pdf)
 
 ### *Brazilian | Analytics Engineer | Data Engineer | Data Scientist | Data Analysis | Business Intelligence | Python | SQL | Power BI | Databricks | PySpark | dbt | ETL/ELT | AWS | Machine Learning*
 
