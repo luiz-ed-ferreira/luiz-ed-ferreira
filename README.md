@@ -2,13 +2,15 @@
 
 [Curriculum PT-BR](PT_BR_LuizEduardo_Ferreira_currículo_2026_v07.pdf) | [Cover Letter PT-BR](Carta%20de%20apresentação%20-%20Luiz%20Eduardo_PT_BR_v07.pdf)
 
-### **Analytics Engineer | Data Science | Data Analytics | Python | SQL | ETL/ELT | Power BI | Databricks | Six Sigma Black Belt**
+### *Analytics Engineer | Data Engineer | Data Scientist | Data Analysis | Business Intelligence | Python | SQL | Power BI | Databricks | PySpark | dbt | ETL/ELT | AWS | Machine Learning*
 
-Bachelor's degree in Engineering, with a specialization in Project Management and Six Sigma Black Belt certification, and currently pursuing an MBA in Data Science, Artificial Intelligence, and Analytics. 
+Mechanical Engineering graduate, with a specialization in Project Management, Six Sigma Black Belt certification, and an MBA in Data Science, Artificial Intelligence, and Analytics.
 
-My professional journey combines **engineering problem-solving, process optimization and data-driven decision making**.
+My professional background combines engineering problem-solving, industrial process optimization, and data-driven decision-making, connecting business requirements with analytical and technological solutions.
 
-I'm particularly interested in **Analytics Engineering, Data Analytics, Data Science, Machine Learning, and Process Automation, with hands-on experience in Python, SQL, ETL/ELT, Power BI, and Databricks**.
+I'm focused on building my career in Analytics Engineering, Data Science, and Data Analytics, with hands-on experience in Python, SQL, dbt, ETL/ELT, Power BI, PySpark, and Databricks.
+
+I'm particularly interested in data modeling, scalable data pipelines, business intelligence, machine learning, and process automation, transforming raw data into reliable information that supports business decisions.
 
 ---
 
